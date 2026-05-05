@@ -5,8 +5,7 @@ const app = express();
 app.use(express.json());
 
 const DISCORD_WEBHOOK = "https://discord.com/api/webhooks/1501025400623468675/L35q2UP3-AyQc_JjcE18ret-IaoVawfe8gRKK_OK9wJVlsIQyL-fRPDsjErdb6x8Ytc5";
-const PORT = 3000;
-
+const PORT = process.env.PORT || 3000;
 const sentNotifs = new Set();
 
 function getTimestamp() {
